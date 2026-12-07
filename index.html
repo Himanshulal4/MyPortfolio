@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Himanshu Lal | B.Tech Undergraduate &amp; Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#top" class="brand">Himanshu Lal</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero section" id="about">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Lalitpur, Uttar Pradesh &middot; B.Tech (2025 &ndash; 2029)</p>
+          <h1>Hi, I&rsquo;m <span>Himanshu Lal</span></h1>
+          <p class="subtitle">B.Tech Undergraduate &amp; Software Developer</p>
+          <p class="bio">
+            Building responsive web interfaces, object-oriented applications in Java, data utilities in Python,
+            and structured file-based systems in C. Focused on clean logic, practical problem solving, and
+            reliable code.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            <a href="https://github.com/Himanshulal4" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/himanshu-lal-22b806416/" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-ring">
+            <img
+              src="Himanshu.jpeg"
+              alt="Himanshu Lal"
+              class="avatar-img"
+              onerror="this.style.display='none'; document.getElementById('avatarFallback').style.display='flex';"
+            />
+            <div class="avatar-fallback" id="avatarFallback" aria-hidden="true">HL</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <h2>Projects</h2>
+          <p>Selected software and web projects across Java, Python, C, and frontend technologies.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="java">Java</button>
+          <button class="filter-btn" data-filter="python">Python</button>
+          <button class="filter-btn" data-filter="c">C</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card" data-category="web">
+            <div class="card-top">
+              <span class="badge">2025 &ndash; Ongoing</span>
+              <a href="https://github.com/Himanshulal4" target="_blank" rel="noopener noreferrer" class="repo-link" aria-label="Online Art Gallery on GitHub">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+            <h3>Online Art Gallery</h3>
+            <p class="tech-line">HTML5 &middot; CSS3 &middot; JavaScript</p>
+            <ul class="card-list">
+              <li>Designed and developed a responsive frontend web application to showcase curated digital artworks and artist profiles.</li>
+              <li>Implemented interactive gallery grids, category filters, and detailed artwork preview modals for intuitive browsing.</li>
+              <li>Built clean layouts and smooth navigation for a consistent experience across desktop and mobile devices.</li>
+            </ul>
+          </article>
+
+          <article class="card project-card" data-category="java">
+            <div class="card-top">
+              <span class="badge">2025</span>
+              <a href="https://github.com/Himanshulal4" target="_blank" rel="noopener noreferrer" class="repo-link" aria-label="Bank Account & Transaction Management System on GitHub">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+            <h3>Bank Account &amp; Transaction Management System</h3>
+            <p class="tech-line">Java &middot; OOP &middot; Collections</p>
+            <ul class="card-list">
+              <li>Engineered an object-oriented banking simulation in Java applying encapsulation, inheritance, and polymorphism.</li>
+              <li>Implemented account creation, balance inquiries, fund transfers, and transaction history logging using Java Collections.</li>
+            </ul>
+          </article>
+
+          <article class="card project-card" data-category="python">
+            <div class="card-top">
+              <span class="badge">2025</span>
+              <a href="https://github.com/Himanshulal4" target="_blank" rel="noopener noreferrer" class="repo-link" aria-label="Automated Expense & Data Analyzer on GitHub">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+            <h3>Automated Expense &amp; Data Analyzer</h3>
+            <p class="tech-line">Python &middot; Pandas &middot; File I/O</p>
+            <ul class="card-list">
+              <li>Developed a Python utility to parse, categorize, and summarize personal expense records from CSV datasets.</li>
+              <li>Automated monthly spending breakdowns and generated clean tabular reports to simplify budget tracking.</li>
+            </ul>
+          </article>
+
+          <article class="card project-card" data-category="c">
+            <div class="card-top">
+              <span class="badge">2025</span>
+              <a href="https://github.com/Himanshulal4" target="_blank" rel="noopener noreferrer" class="repo-link" aria-label="Library & Student Record Management System on GitHub">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+            <h3>Library &amp; Student Record Management System</h3>
+            <p class="tech-line">C &middot; File Handling &middot; Data Structures</p>
+            <ul class="card-list">
+              <li>Built a console-based management application in C utilizing structures, pointers, and binary file handling for persistent storage.</li>
+              <li>Implemented core CRUD operations including record insertion, search, modification, and deletion with input validation.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <h2>Education</h2>
+          <p>Academic background and foundational schooling.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="card edu-card">
+            <div class="edu-meta">
+              <span class="badge">2025 &ndash; 2029</span>
+              <span class="edu-score">Pursuing</span>
+            </div>
+            <h3>Bachelor of Technology (B.Tech)</h3>
+            <p class="edu-org">Koneru Lakshmaiah Education Foundation</p>
+          </div>
+
+          <div class="card edu-card">
+            <div class="edu-meta">
+              <span class="badge">2023 &ndash; 2025</span>
+              <span class="edu-score">76%</span>
+            </div>
+            <h3>Intermediate (Class 12th)</h3>
+            <p class="edu-org">St. Dominic Savio English Medium School (ICSE)</p>
+          </div>
+
+          <div class="card edu-card">
+            <div class="edu-meta">
+              <span class="badge">2023</span>
+              <span class="edu-score">87%</span>
+            </div>
+            <h3>Secondary (Class 10th)</h3>
+            <p class="edu-org">St. Dominic Savio English Medium School (ICSE)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <h2>Skills</h2>
+          <p>Languages, core computer science fundamentals, and development tools.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card">
+            <h3>Programming Languages</h3>
+            <div class="chip-group">
+              <span class="chip">C</span>
+              <span class="chip">Python</span>
+              <span class="chip">Java</span>
+              <span class="chip">JavaScript</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Web Technologies</h3>
+            <div class="chip-group">
+              <span class="chip">HTML5</span>
+              <span class="chip">CSS3</span>
+              <span class="chip">Responsive Web Design</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Core Concepts &amp; Libraries</h3>
+            <div class="chip-group">
+              <span class="chip">Object-Oriented Programming (OOP)</span>
+              <span class="chip">Data Structures</span>
+              <span class="chip">File Handling</span>
+              <span class="chip">Pandas</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Tools &amp; IDEs</h3>
+            <div class="chip-group">
+              <span class="chip">Git</span>
+              <span class="chip">GitHub</span>
+              <span class="chip">VS Code</span>
+              <span class="chip">Eclipse</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2>Contact</h2>
+          <p>Reach out for internships, coding collaborations, or project discussions.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-info">
+            <div class="contact-item">
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:lalhimanshu330@gmail.com">lalhimanshu330@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <i class="fa-solid fa-phone"></i>
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:+919236710048">+91-9236710048</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <strong>Location</strong>
+                <span>Lalitpur, Uttar Pradesh</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <i class="fa-brands fa-linkedin"></i>
+              <div>
+                <strong>LinkedIn</strong>
+                <a href="https://www.linkedin.com/in/himanshu-lal-22b806416/" target="_blank" rel="noopener noreferrer">himanshu-lal-22b806416</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <i class="fa-brands fa-github"></i>
+              <div>
+                <strong>GitHub</strong>
+                <a href="https://github.com/Himanshulal4" target="_blank" rel="noopener noreferrer">Himanshulal4</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="card contact-form" id="contactForm">
+            <h3>Send a Message</h3>
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" placeholder="Enter your name" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail">Your Email</label>
+              <input type="email" id="senderEmail" name="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Write your message..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Open in Email Client</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Himanshu Lal. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com/Himanshulal4" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/himanshu-lal-22b806416/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:lalhimanshu330@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
